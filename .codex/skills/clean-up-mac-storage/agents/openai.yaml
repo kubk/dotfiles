@@ -1,0 +1,5 @@
+interface:
+  display_name: "Clean Up Mac Storage"
+  short_description: "Find what fills the disk and trash what you pick"
+policy:
+  allow_implicit_invocation: false
