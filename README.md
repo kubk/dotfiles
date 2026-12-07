@@ -33,6 +33,7 @@ ln -s ~/projects/dotfiles/kill-all-mcp.sh ~/.local/bin/kill-all-mcp.sh
 - `ln -s ~/projects/dotfiles/.hammerspoon ~/.hammerspoon`
 - `mkdir -p ~/.config/cmux`
 - `ln -s ~/projects/dotfiles/.config/cmux/cmux.json ~/.config/cmux/cmux.json`
+- `ln -s ~/projects/dotfiles/.config/cmux/settings.json ~/.config/cmux/settings.json`
 - `mkdir -p ~/Library/Preferences/pnpm`
 - `ln -s ~/projects/dotfiles/.config/pnpm/config.yaml ~/Library/Preferences/pnpm/config.yaml`
 - `brew install --cask visual-studio-code`
