@@ -93,6 +93,14 @@ Shortcuts:
 - `Cmd+Shift+[` / `Cmd+Shift+]` → switch to the previous/next surface
 - `Cmd+Shift+U` → jump to the latest unread notification
 
+### Rex
+
+- Set the default terminal font size (`Cmd +` only resizes the current block): quit Rex with `Cmd+Q`, run the command below from another terminal, then reopen Rex
+
+```sh
+defaults write com.superlogical.rex Workspace.terminalFontPointSize -float 15
+```
+
 ### Spotlight
 
 - Exclude `~/projects` from indexing in **System Settings → Spotlight → Search Privacy**
