@@ -95,6 +95,15 @@ Shortcuts:
 
 ### Rex
 
+Set up:
+- `mkdir -p ~/.config/rex`
+- `ln -s ~/projects/dotfiles/.config/rex/init.lua ~/.config/rex/init.lua`
+- After editing `init.lua`, run `rex config reload`
+
+Shortcuts:
+- `Cmd+Shift+R` → rename the current session
+
+Font size:
 - Set the default terminal font size (`Cmd +` only resizes the current block): quit Rex with `Cmd+Q`, run the command below from another terminal, then reopen Rex
 
 ```sh
