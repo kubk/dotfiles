@@ -101,6 +101,7 @@ Set up:
 - After editing `init.lua`, run `rex config reload`
 
 Shortcuts:
+- `Cmd+N` → new session starting in `~/projects`
 - `Cmd+Shift+R` → rename the current session
 
 Font size:
