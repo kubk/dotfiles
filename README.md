@@ -111,6 +111,11 @@ Font size:
 defaults write com.superlogical.rex Workspace.terminalFontPointSize -float 15
 ```
 
+### External monitor brightness
+
+- `brew install m1ddc`
+- `m1ddc set luminance 40` → set brightness (0–100); the monitor keeps it after a power cycle
+
 ### Spotlight
 
 - Exclude `~/projects` from indexing in **System Settings → Spotlight → Search Privacy**
